@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<meta name="recap-version" content="rc-20261219-visual1">
+<title>2026 아축 · 마무리 멘트</title>
+<meta property="og:title" content="2026 아축 마무리 멘트">
+<style>
+  :root{--bg:#070b14;--panel:#0f1729;--line:rgba(255,255,255,.09);--ink:#f8fafc;--muted:#8b98ad;--lime:#b6f04a;--amber:#fbbf24}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif}
+  body{min-height:100vh;background:radial-gradient(120% 50% at 50% -10%,#13294d 0%,#070b14 60%)}
+  .app{max-width:480px;margin:0 auto;padding:18px 16px 32px}
+  .hero{position:relative;border-radius:26px;overflow:hidden;height:150px;background:linear-gradient(165deg,#0f3b2a,#0b2536 70%);margin-bottom:18px}
+  .hero svg.bg{position:absolute;inset:0;width:100%;height:100%}
+  .hero .t{position:absolute;left:20px;bottom:16px}
+  .hero .s{font-size:12px;letter-spacing:.22em;color:var(--lime);font-weight:800}
+  .hero h1{margin:4px 0 0;font-size:28px;font-weight:900;letter-spacing:-.03em}
+  form{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:20px 18px}
+  label{display:block;font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:800;margin:16px 0 7px}
+  label:first-child{margin-top:0}
+  label .opt{letter-spacing:0;font-weight:600;color:#56627a;margin-left:4px}
+  select,input[type=text],textarea{width:100%;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.05);color:var(--ink);outline:none;-webkit-appearance:none;appearance:none}
+  select{background-image:linear-gradient(45deg,transparent 50%,#8b98ad 50%),linear-gradient(135deg,#8b98ad 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+  select option{color:#0f172a}
+  textarea{min-height:130px;resize:vertical;line-height:1.5}
+  input:focus,select:focus,textarea:focus{border-color:rgba(182,240,74,.6)}
+  button{width:100%;margin-top:20px;height:52px;font-size:17px;font-weight:800;border:0;border-radius:16px;background:var(--lime);color:#07120a;cursor:pointer}
+  button.secondary{background:rgba(255,255,255,.08);color:var(--ink);margin-top:10px;height:46px;font-size:15px}
+  .msg{margin-top:12px;font-size:14px;text-align:center;display:none}
+  .msg.ok{display:block;color:var(--lime)} .msg.err{display:block;color:#f87171} .msg.info{display:block;color:var(--amber)}
+  .preview{white-space:pre-wrap;background:rgba(255,255,255,.04);border-radius:14px;padding:12px;font-size:14px;margin-top:10px;color:#dbe3ef}
+  .recapBox{display:none;margin-top:14px}
+  .recapBox a{display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;border:1px solid rgba(182,240,74,.5);color:var(--lime);font-weight:800;font-size:16px;text-decoration:none}
+  #customWrap{display:none}
+  #fallback{display:none}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="hero">
+    <svg class="bg" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><pattern id="st" width="50" height="150" patternUnits="userSpaceOnUse"><rect width="25" height="150" fill="#fff" opacity=".03"/></pattern></defs>
+      <rect width="400" height="150" fill="url(#st)"/>
+      <g fill="none" stroke="#b6f04a" stroke-opacity=".3" stroke-width="2"><rect x="18" y="14" width="364" height="240" rx="4"/><line x1="200" y1="14" x2="200" y2="254"/><circle cx="200" cy="100" r="40"/><path d="M18 50h56v120H18"/></g>
+      <g transform="translate(300 30)"><circle cx="34" cy="34" r="30" fill="#f8fafc" fill-opacity=".92"/><polygon points="34,19 46,28 41,42 27,42 22,28" fill="#0b1220"/><g stroke="#0b1220" stroke-width="2.4" stroke-linecap="round"><line x1="34" y1="19" x2="34" y2="6"/><line x1="46" y1="28" x2="59" y2="24"/><line x1="41" y1="42" x2="49" y2="55"/><line x1="27" y1="42" x2="19" y2="55"/><line x1="22" y1="28" x2="9" y2="24"/></g></g>
+    </svg>
+    <div class="t"><div class="s">2026 시즌</div><h1>마무리 멘트</h1></div>
+  </div>
+
+  <form id="f" novalidate>
+    <label for="player">이름</label>
+    <select id="player" required><option value="">이름 선택</option></select>
+    <div id="customWrap">
+      <label for="custom">이름 직접 입력</label>
+      <input type="text" id="custom" maxlength="30" placeholder="이름">
+    </div>
+
+    <label for="comment">2026 마무리 멘트</label>
+    <textarea id="comment" maxlength="500" required placeholder="올해 한마디"></textarea>
+
+    <label for="highlight">기억에 남는 장면 <span class="opt">선택</span></label>
+    <input type="text" id="highlight" maxlength="120">
+
+    <label for="goal">2027 목표 <span class="opt">선택</span></label>
+    <input type="text" id="goal" maxlength="120">
+
+    <button type="submit" id="submitBtn">남기기</button>
+    <div id="msg" class="msg" role="status"></div>
+
+    <div class="recapBox" id="recapBox"><a id="recapLink" href="./index.html" target="_top">내 카드 보기 →</a></div>
+
+    <div id="fallback">
+      <div class="preview" id="previewText"></div>
+      <button type="button" class="secondary" id="copyBtn">복사하기</button>
+    </div>
+  </form>
+</div>
+
+<script>
+/* SUBMIT_ENDPOINT: "" 이면 미리보기·복사 모드. 주소가 있으면 JSON POST (text/plain). */
+const SUBMIT_ENDPOINT = "";
+
+const REGULAR_PLAYERS = ["도훈","영택","만규","주홍","덕우","기영 (YB)","인식","준회","찬립","하준","준현","우진","경훈","성재","한길","명호","영민","규창"];
+const OTHER_NAMES = ["최대성","주한"];
+const CUSTOM = "__custom__";
+const sel = document.getElementById('player');
+REGULAR_PLAYERS.forEach(n => sel.add(new Option(n, n)));
+OTHER_NAMES.forEach(n => sel.add(new Option(n, n)));
+sel.add(new Option("직접 입력", CUSTOM));
+const $ = id => document.getElementById(id);
+const squash = s => String(s || '').replace(/\s+/g, '').toLowerCase();
+
+function currentName(){
+  let n = sel.value === CUSTOM ? $('custom').value.trim() : sel.value;
+  const k = squash(n);
+  if (k === 'yb' || k === '기영' || k === '기영(yb)') n = '기영';
+  return sel.value ? n : '';
+}
+function recapKey(n){ return n; }
+function updateRecapLink(saved){
+  const n = currentName();
+  if (!n) { $('recapBox').style.display = 'none'; return; }
+  if (saved) {
+    try { localStorage.setItem('recap2026_preview_' + recapKey(n), JSON.stringify({ player: n, comment: $('comment').value.trim(), highlight: $('highlight').value.trim(), goal_2027: $('goal').value.trim(), saved_at: new Date().toISOString() })); } catch (e) {}
+  }
+  $('recapLink').href = './index.html?player=' + encodeURIComponent(n);
+  $('recapBox').style.display = 'block';
+}
+sel.addEventListener('change', () => { $('customWrap').style.display = sel.value === CUSTOM ? 'block' : 'none'; updateRecapLink(false); });
+$('custom').addEventListener('input', () => updateRecapLink(false));
+
+// ?player= 로 들어오면 미리 선택
+(function(){
+  const q = new URL(location.href).searchParams.get('player');
+  if (!q) return;
+  const k = squash(q);
+  const want = (k === 'yb' || k === '기영' || k === '기영(yb)') ? '기영 (YB)' : q;
+  const opt = Array.from(sel.options).find(o => squash(o.value) === squash(want));
+  if (opt) sel.value = opt.value; else { sel.value = CUSTOM; $('custom').value = q; $('customWrap').style.display = 'block'; }
+  updateRecapLink(false);
+})();
+
+function show(kind, text){ const m = $('msg'); m.className = 'msg ' + kind; m.textContent = text; }
+function collect(){
+  return { type: 'recap_comment_2026', player: currentName(), comment: $('comment').value.trim(), highlight: $('highlight').value.trim(), goal_2027: $('goal').value.trim(), submitted_at: new Date().toISOString() };
+}
+function asText(d){
+  const lines = ['[2026 아축 마무리 멘트]', '이름: ' + (d.player === '기영' ? '기영 (YB)' : d.player), '멘트: ' + d.comment];
+  if (d.highlight) lines.push('기억에 남는 장면: ' + d.highlight);
+  if (d.goal_2027) lines.push('2027 목표: ' + d.goal_2027);
+  return lines.join('\n');
+}
+function showFallback(d, why){ $('previewText').textContent = asText(d); $('fallback').style.display = 'block'; show('info', why); }
+$('copyBtn').addEventListener('click', async () => {
+  const t = $('previewText').textContent;
+  try { await navigator.clipboard.writeText(t); show('ok', '복사했어요'); }
+  catch (e) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); show('ok', '복사했어요'); } catch (e2) { show('err', '길게 눌러 복사해 주세요'); } ta.remove(); }
+});
+$('f').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const d = collect();
+  if (!sel.value) return show('err', '이름을 선택해 주세요');
+  if (!d.player) return show('err', '이름을 입력해 주세요');
+  if (!d.comment) return show('err', '멘트를 적어 주세요');
+  $('fallback').style.display = 'none';
+  if (!SUBMIT_ENDPOINT) { showFallback(d, '미리보기 · 복사해서 전달해 주세요'); updateRecapLink(true); return; }
+  const btn = $('submitBtn'); btn.disabled = true;
+  try {
+    const res = await fetch(SUBMIT_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) });
+    if (!res.ok && res.type !== 'opaque') throw new Error('HTTP ' + res.status);
+    show('ok', '저장됐어요');
+  } catch (e) { btn.disabled = false; showFallback(d, '전송 실패 · 복사해서 전달해 주세요'); updateRecapLink(true); }
+});
+</script>
+</body>
+</html>
